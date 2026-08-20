@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @ujjwalbhatnagar
-- 🌱 I’m currently working in low latency development. Also, I have extensive experience in fincrime.
+- 🌱 I’m currently working in fraud. Also, I have extensive experience in low latency.
 - 📫 How to reach me mailto:ujjwalbhatnagar18@gmail.com
 
 <!---
