@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Ujjwal.
-- 🌱 I’m currently working in fraud analytics. Also, I have extensive experience in low latency development and CUDA architecture.
+- 🌱 Experience in fincrime analytics and backend using python stack.
 - 📫 How to reach me mailto:ujjwalbhatnagar18@gmail.com
 
 <!---
