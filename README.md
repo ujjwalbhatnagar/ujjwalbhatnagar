@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Ujjwal.
-- 🌱 Experience in fincrime analytics and backend using python stack.
+- 🌱 Experience in Machine Learning and System Performances.
 - 📫 How to reach me mailto:ujjwalbhatnagar18@gmail.com
 
 <!---
